@@ -1,6 +1,6 @@
-import feat1 from '../assets/'
-import feat2 from '../assets/'
-import feat3 from '../assets/'
+import feat1 from '../assets/feat1.jpg'
+import feat2 from '../assets/feat2.jpg'
+import feat3 from '../assets/feat3.jpg'
 
 // Sample data for the featured articles
 const featuredPosts = [

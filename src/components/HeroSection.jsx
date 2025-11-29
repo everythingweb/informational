@@ -116,7 +116,7 @@ const HeroSection = () => {
           <div className="flex items-center bg-gray-50 p-4 rounded-lg shadow-sm">
             <div className="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mr-4">
               {/* Team Logos */}
-              <span className="text-xs font-semibold text-gray-600">VS</span>
+              <span className="text-xs font-semibold">VS</span>
             </div>
             <div className="flex-grow">
               <div className="flex justify-between items-center mb-1">

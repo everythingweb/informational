@@ -1,11 +1,11 @@
 import React from 'react';
 import { ClockIcon, TagIcon } from '@heroicons/react/24/solid';
-import info1 from '../assets/'
-import info2 from '../assets/'
-import info3 from '../assets/'
-import info4 from '../assets/'
-import info5 from '../assets/'
-import info6 from '../assets/'
+import info1 from '../assets/info1.jpg'
+import info2 from '../assets/info22.jpg'
+import info3 from '../assets/inf03.jpg'
+import info4 from '../assets/info4.jpg'
+import info5 from '../assets/info5.jpg'
+import info6 from '../assets/info6.jpg'
 
 
 // Sample data for the latest articles
@@ -128,7 +128,6 @@ const LatestPostsFeed = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-6 md:mb-10 text-center">
-          ✨ Latest Articles
         </h2>
         
         {/* Articles Grid */}
