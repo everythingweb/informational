@@ -65,7 +65,7 @@ const HeroSection = () => {
             <div className="flex-grow">
               <div className="flex justify-between items-center mb-1">
                 <span className="font-semibold text-gray-700">Tottenham Hotspur</span>
-                <span className="font-bold text-gray-800">0</span>
+                <span className="font-bold text-gray-800">3</span>
               </div>
               <div className="flex justify-between items-center">
                 <span className="font-semibold text-gray-700">Real Madrid FC</span>
@@ -102,11 +102,11 @@ const HeroSection = () => {
             <div className="flex-grow">
               <div className="flex justify-between items-center mb-1">
                 <span className="font-semibold text-gray-700">Tottenham Hotspur</span>
-                <span className="font-bold text-gray-800">0</span>
+                <span className="font-bold text-gray-800">4</span>
               </div>
               <div className="flex justify-between items-center">
                 <span className="font-semibold text-gray-700">Real Madrid FC</span>
-                <span className="font-bold text-gray-800">2</span>
+                <span className="font-bold text-gray-800">5</span>
               </div>
               <p className="text-xs text-gray-500 mt-2">Get statistics for the Real Madrid vs. Tottenham Hotspur 2019 Audi Cup, Semifinals football match now.</p>
             </div>
@@ -121,11 +121,11 @@ const HeroSection = () => {
             <div className="flex-grow">
               <div className="flex justify-between items-center mb-1">
                 <span className="font-semibold text-gray-700">Manchester United</span>
-                <span className="font-bold text-gray-800">0</span>
+                <span className="font-bold text-gray-800">1</span>
               </div>
               <div className="flex justify-between items-center">
                 <span className="font-semibold text-gray-700">Leicester City</span>
-                <span className="font-bold text-gray-800">2</span>
+                <span className="font-bold text-gray-800">3</span>
               </div>
               <p className="text-xs text-gray-500 mt-2">Get statistics for Manchester United vs. Leicester City 2019 Audi Cup, Semifinals football match now.</p>
             </div>
